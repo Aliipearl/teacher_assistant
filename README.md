@@ -1,1 +1,4 @@
-# teacher_assistant
+# مساعد المعلم
+npm install && npm run dev  -> http://localhost:3000
+المحتوى (الدروس وأسئلة الدروس والتكليفات والاختبارات النهائية): lib/content.ts
+الإعدادات العامة (رابط QR، فيديو السيرة، الفيديو التعريفي): lib/config.ts
